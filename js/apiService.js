@@ -5,8 +5,8 @@
 
 export const CONFIG = {
   // 部署完 GAS Web App 與 Google OAuth 後，請填入以下兩組正式值：
-  GAS_ENDPOINT: 'https://script.google.com/macros/s/請替換為部署後的WebAppID/exec',
-  GOOGLE_CLIENT_ID: '請替換為GoogleCloudOAuth用戶端ID.apps.googleusercontent.com',
+  GAS_ENDPOINT: 'https://script.google.com/macros/s/AKfycbyr3cLN2Q7EMWFbdvv_X5wIi7g0NNfYsep-rxWznFb90_CWvAM17OjTSx9mtoU_WUoTPg/exec',
+  GOOGLE_CLIENT_ID: '387900925502.apps.googleusercontent.com',
   TOKEN_STORAGE_KEY: 'majia_church_id_token'
 };
 
